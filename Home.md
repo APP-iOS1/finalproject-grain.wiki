@@ -45,10 +45,11 @@ commit -m "[Add]#2 ~~~~한글로 상세히 적기"
 
 <br>
 
-# 💬 데일리 스크럼
-
-# 🏃 **주간 스프린트**
+# 💬 데일리 스크럼 / 🏃 **주간 스프린트**
+ > <A href = https://statuesque-cast-fac.notion.site/5070d978a8a54836a9a8f80a132ec6dd > 노션 링크</A>
 
 # 📝 백로그
+> <A href = https://statuesque-cast-fac.notion.site/c50ded059f2b4d2fa34c529e4cfc3b3a > 노션 링크</A>
+
 
 # 📖 Grain_Wiki
