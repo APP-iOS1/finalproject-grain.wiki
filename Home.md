@@ -53,3 +53,4 @@ commit -m "[Add]#2 ~~~~한글로 상세히 적기"
 
 
 # 📖 Grain_Wiki
+> <A href = https://statuesque-cast-fac.notion.site/49c7bf115065401bbeb3c5795c0b52e4 > 노션 링크</A>
